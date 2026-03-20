@@ -1,0 +1,13 @@
+# Binários
+go-scraper
+*.exe
+
+# Configurações sensíveis (senha do banco!)
+config.yaml
+
+# IDEs
+.vscode/
+.idea/
+
+# Dependências compiladas
+vendor/
